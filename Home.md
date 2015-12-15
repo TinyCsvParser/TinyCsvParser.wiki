@@ -2,7 +2,6 @@
 
 [TinyCsvParser] is an easy to use, easy to extend and high-performance library for CSV parsing for .NET.
 
-
 ## Basic Usage ##
 
 Imagine we have list of Persons in a CSV file with their first name, last name and birthdate.
