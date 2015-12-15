@@ -14,7 +14,11 @@ public CsvParserOptions(bool skipHeader, char[] fieldsSeparator, int degreeOfPar
 
 The parameters are:
 
-* ``skipHeader``: Signals to skip the header row (true) or not (false)
-* ``fieldsSeparator``: The column delimiter, which is used to split a line (see the documentation on the [String.Split Method])
-* ``degreeOfParallelism`` - The number of threads used to do the mapping and further processing. The default is ``Environment.ProcessorCount``
-* ``keepOrder``: The input is processed in parallel, so the results can be unordered. ``keepOrder`` signals wether to keep the original order (true) or return the unordered results (false). The default is ``true``
+* ``skipHeader``
+    * Signals to skip the header row (true) or not (false).
+* ``fieldsSeparator``
+     * The column delimiter, which is used to split a line (see the documentation on the [String.Split Method]).
+* ``degreeOfParallelism``
+    * The number of threads used to do the mapping and further processing. The default is ``Environment.ProcessorCount``.
+* ``keepOrder``
+     * The input is processed in parallel, so the results can be unordered. ``keepOrder`` signals wether to keep the original order (true) or return the unordered results (false). The default is ``true``.
