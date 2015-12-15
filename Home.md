@@ -1,6 +1,6 @@
 [TinyCsvParser]: https://github.com/bytefish/TinyCsvParser
 
-[TinyCsvParser] is an easy to use, easy to extend and high-performance library for CSV parsing for .NET. It is one of the fastest CSV parsers in .NET and fun to work with!
+[TinyCsvParser] is an easy to use, easy to extend and high-performance library for CSV parsing for .NET.
 
 ## Basic Usage ##
 
