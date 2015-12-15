@@ -10,10 +10,7 @@
 1. **TypeConverters**
     * [What is a TypeConverter][TypeConverter]
     * [Available TypeConverter][availableconverters]
-
 1. **Examples**
-    * [Parsing values with custom Formats][custom]
-    * [Parsing Enums][parseenums]
-
-   
+    * [Data with Custom Formats][custom]
+    * [Parsing Enums][parseenums]  
 1. [Additional Resources]
