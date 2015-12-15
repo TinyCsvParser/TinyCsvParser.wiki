@@ -1,4 +1,4 @@
-The following ``TypeConverter`` are built-in:
+``TypeConverter`` for the following types are built-in:
 
 * ``Bool``, ``Bool?``
 * ``Byte``, ``Byte?``
