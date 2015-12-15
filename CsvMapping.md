@@ -18,8 +18,3 @@ private class CsvPersonMapping : CsvMapping<Person>
     }
 }
 ```
-
-A ``TypeConverter`` is used to convert from a ``string`` value into a .NET type. When you are defining 
-a ``CsvMapping`` and map the property with ``MapProperty(...)``, the ``TypeConverter`` for the .NET type 
-is resolved and subsequently used for parsing the data. Please see the section on ``TypeConverter`` on 
-how to parse custom formats and use your own ``TypeConverter`` for a mapping.
