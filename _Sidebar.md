@@ -9,6 +9,7 @@
 [CsvParser]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParser
 [CsvParserOptions]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParserOptions
 [CsvReaderOptions]: https://github.com/bytefish/TinyCsvParser/wiki/CsvReaderOptions
+[AdditionalResources]: https://github.com/bytefish/TinyCsvParser/wiki/Additional-Resources
 
 1. [Introduction][home]
     * [CsvMapping][CsvMapping]
@@ -20,4 +21,4 @@
 1. **Examples**
     * [Custom Formats][custom]
     * [Parsing Enums][parseenums]  
-1. [Additional Resources]
+1. [Additional Resources][AdditionalResources]
