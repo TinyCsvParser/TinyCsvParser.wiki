@@ -1,6 +1,6 @@
-## Parsing Enums ##
-
 Sometimes it is neccessary to parse the CSV data into an enum, which can be done with the ``EnumConverter``.
+
+## Example ##
 
 Imagine we have a CSV file containing a vehicle:
 
