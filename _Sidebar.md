@@ -8,7 +8,7 @@
 [CsvMapping]: https://github.com/bytefish/TinyCsvParser/wiki/CsvMapping
 
 1. [Introduction][home]
-    * [CsvMapping][Defining the Mapping]
+    * [Defining the Mapping][CsvMapping]
 1. **TypeConverters**
     * [What is a TypeConverter][TypeConverter]
     * [Available TypeConverter][availableconverters]
