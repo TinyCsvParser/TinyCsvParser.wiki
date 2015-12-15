@@ -13,6 +13,7 @@
 1. [Introduction][home]
     * [CsvMapping][CsvMapping]
     * [CsvParserOptions][CsvParserOptions]
+    * [CsvReaderOptions][CsvReaderOptions]
     * [CsvParser][CsvParser]
 1. [TypeConverters][typeconverter]
     * [Available TypeConverter][availableconverters]
