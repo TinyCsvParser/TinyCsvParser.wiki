@@ -8,6 +8,7 @@
 [CsvMapping]: https://github.com/bytefish/TinyCsvParser/wiki/CsvMapping
 [CsvParser]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParser
 [CsvParserOptions]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParserOptions
+[CsvReaderOptions]: https://github.com/bytefish/TinyCsvParser/wiki/CsvReaderOptions
 
 1. [Introduction][home]
     * [CsvMapping][CsvMapping]
