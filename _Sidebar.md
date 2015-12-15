@@ -14,6 +14,6 @@
 1. [TypeConverters][typeconverter]
     * [Available TypeConverter][availableconverters]
 1. **Examples**
-    * [Data with Custom Formats][custom]
+    * [Custom Formats][custom]
     * [Parsing Enums][parseenums]  
 1. [Additional Resources]
