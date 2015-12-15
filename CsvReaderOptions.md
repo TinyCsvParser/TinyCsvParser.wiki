@@ -11,4 +11,5 @@ public CsvReaderOptions(string[] newLine)
 
 The parameter is:
 
-* ``newLine``: Defines the character used for splitting the input data into lines (for example ``new[] { Environment.NewLine }``)
+* ``newLine``
+** Defines the character used for splitting the input data into lines (for example ``new[] { Environment.NewLine }``)
