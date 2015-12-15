@@ -7,8 +7,11 @@
 
 1. [Introduction][home]
 1. 
-1. **Converters**
-    * [TypeConverter][TypeConverter]
-    * [Custom Formats][custom]
+1. **TypeConverters**
+    * [What is a TypeConverter][TypeConverter]
 1. **Examples**
+    * [Parsing values with custom Formats][custom]
     * [Parsing Enums][parseenums]
+
+   
+1. [Additional Resources]
