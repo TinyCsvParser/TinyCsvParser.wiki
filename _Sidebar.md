@@ -6,6 +6,7 @@
 [parseenums]: https://github.com/bytefish/TinyCsvParser/wiki/Parsing-Enums
 [availableconverters]: https://github.com/bytefish/TinyCsvParser/wiki/Available-Converters
 [CsvMapping]: https://github.com/bytefish/TinyCsvParser/wiki/CsvMapping
+[CsvParser]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParser
 
 1. [Introduction][home]
     * [Defining the Mapping][CsvMapping]
