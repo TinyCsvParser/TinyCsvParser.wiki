@@ -11,8 +11,7 @@
 1. [Introduction][home]
     * [CsvMapping][CsvMapping]
     * [CsvParser][CsvParser]
-1. **TypeConverters**
-    * [What is a TypeConverter][TypeConverter]
+1. [TypeConverters][typeconverter]
     * [Available TypeConverter][availableconverters]
 1. **Examples**
     * [Data with Custom Formats][custom]
