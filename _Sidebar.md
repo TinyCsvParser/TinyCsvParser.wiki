@@ -7,9 +7,11 @@
 [availableconverters]: https://github.com/bytefish/TinyCsvParser/wiki/Available-Converters
 [CsvMapping]: https://github.com/bytefish/TinyCsvParser/wiki/CsvMapping
 [CsvParser]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParser
+[CsvParserOptions]: https://github.com/bytefish/TinyCsvParser/wiki/CsvParserOptions
 
 1. [Introduction][home]
     * [CsvMapping][CsvMapping]
+    * [CsvParserOptions][CsvParserOptions]
     * [CsvParser][CsvParser]
 1. [TypeConverters][typeconverter]
     * [Available TypeConverter][availableconverters]
