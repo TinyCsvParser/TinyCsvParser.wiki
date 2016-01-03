@@ -1,1 +1,0 @@
-[home]: https://github.com/bytefish/TinyCsvParser/wiki/Home
